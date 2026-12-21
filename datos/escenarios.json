@@ -1,0 +1,167 @@
+{
+  "ahora": 1792400400,
+  "politicaOraculo": {
+    "activo": "CACAO/USD",
+    "decimales": 8,
+    "edadMaxima": 60,
+    "desviacionBps": 1000,
+    "minimoFuentes": 2,
+    "fuentes": {
+      "feedA": "proveedorA",
+      "feedB": "proveedorB"
+    }
+  },
+  "oraculo": {
+    "activo": "CACAO/USD",
+    "spot": "25000000000",
+    "fuentes": [
+      {
+        "id": "feedA",
+        "precio": "25000000000",
+        "decimales": 8,
+        "actualizado": 1792400390
+      },
+      {
+        "id": "feedB",
+        "precio": "25000000000",
+        "decimales": 8,
+        "actualizado": 1792400390
+      }
+    ]
+  },
+  "spotManipulado": "45000000000",
+  "creditoIngenuo": "22500",
+  "creditoConReferencia": "12500",
+  "politicaDapp": {
+    "origen": "http://localhost:5600",
+    "chainId": 31337,
+    "cuenta": "0x0000000000000000000000000000000000000065",
+    "boveda": "0x0000000000000000000000000000000000000066",
+    "token": "0x0000000000000000000000000000000000000067",
+    "spender": "0x0000000000000000000000000000000000000068",
+    "maximoDeposito": "800000000000000000",
+    "maximoAprobacion": "800000000000000000000",
+    "noncesUsados": [
+      "UTILIZADO-01"
+    ]
+  },
+  "solicitudDeposito": {
+    "origen": "http://localhost:5600",
+    "chainId": 31337,
+    "cuenta": "0x0000000000000000000000000000000000000065",
+    "destino": "0x0000000000000000000000000000000000000066",
+    "datos": "0x3d922f90",
+    "valor": "100000000000000000",
+    "vence": 1792400460,
+    "nonce": "NUEVO-01",
+    "intencion": {
+      "accion": "depositar",
+      "cantidad": "100000000000000000"
+    }
+  },
+  "solicitudAprobacion": {
+    "origen": "http://localhost:5600",
+    "chainId": 31337,
+    "cuenta": "0x0000000000000000000000000000000000000065",
+    "destino": "0x0000000000000000000000000000000000000067",
+    "datos": "0x095ea7b300000000000000000000000000000000000000000000000000000000000000680000000000000000000000000000000000000000000000056bc75e2d63100000",
+    "valor": "0",
+    "vence": 1792400460,
+    "nonce": "NUEVO-02",
+    "intencion": {
+      "accion": "approve",
+      "cantidad": "100000000000000000000",
+      "spender": "0x0000000000000000000000000000000000000068"
+    }
+  },
+  "politicaMonitor": {
+    "chainId": 31337,
+    "contrato": "0x0000000000000000000000000000000000000066",
+    "administrador": "0x0000000000000000000000000000000000000069",
+    "pausador": "0x000000000000000000000000000000000000006a",
+    "cabeza": 120,
+    "confirmaciones": 3,
+    "ventanaBloques": 3,
+    "umbralTransferencia": "1000",
+    "cambios": [
+      {
+        "actor": "0x000000000000000000000000000000000000006b",
+        "txHash": "0x0000000000000000000000000000000000000000000000000000000000000032",
+        "desde": 100,
+        "hasta": 104
+      }
+    ]
+  },
+  "eventos": [
+    {
+      "tipo": "RolConcedido",
+      "actor": "0x0000000000000000000000000000000000000069",
+      "rol": "OPERADOR",
+      "bloque": 100,
+      "chainId": 31337,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+      "logIndex": 0,
+      "removed": false
+    },
+    {
+      "tipo": "Pausa",
+      "actor": "0x000000000000000000000000000000000000006a",
+      "bloque": 101,
+      "chainId": 31337,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+      "logIndex": 0,
+      "removed": false
+    },
+    {
+      "tipo": "Transferencia",
+      "actor": "0x0000000000000000000000000000000000000068",
+      "cantidad": "250",
+      "bloque": 102,
+      "chainId": 31337,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000003",
+      "logIndex": 0,
+      "removed": false
+    },
+    {
+      "tipo": "Actualizacion",
+      "actor": "0x000000000000000000000000000000000000006c",
+      "bloque": 103,
+      "chainId": 31337,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000004",
+      "logIndex": 0,
+      "removed": false
+    },
+    {
+      "tipo": "RolConcedido",
+      "actor": "0x000000000000000000000000000000000000006c",
+      "rol": "ADMIN",
+      "bloque": 105,
+      "chainId": 31337,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000005",
+      "logIndex": 0,
+      "removed": false
+    },
+    {
+      "tipo": "Transferencia",
+      "actor": "0x0000000000000000000000000000000000000068",
+      "cantidad": "1500",
+      "bloque": 106,
+      "chainId": 31337,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000006",
+      "logIndex": 0,
+      "removed": false
+    }
+  ],
+  "gobernanza": {
+    "demoraMinimaHoras": 24,
+    "aprobacionesRequeridas": 2,
+    "contencion": "Pausa inmediata por seguridad; reanudación tras revisión técnica y aprobación documentada",
+    "cambio": "Nueva versión revisada con pruebas y dos aprobaciones antes de programar la migración"
+  }
+}

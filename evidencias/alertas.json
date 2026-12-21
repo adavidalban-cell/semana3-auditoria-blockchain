@@ -1,0 +1,54 @@
+{
+  "procesados": 6,
+  "alertas": [
+    {
+      "clave": "31337:0x0000000000000000000000000000000000000000000000000000000000000002:0",
+      "codigo": "PAUSA",
+      "severidad": "MEDIA",
+      "bloque": 101,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "responsable": "Equipo de respuesta",
+      "procedimiento": "docs/RESPUESTA.md"
+    },
+    {
+      "clave": "31337:0x0000000000000000000000000000000000000000000000000000000000000004:0",
+      "codigo": "ACTUALIZACION_NO_APROBADA",
+      "severidad": "CRITICA",
+      "bloque": 103,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "responsable": "Equipo de respuesta",
+      "procedimiento": "docs/RESPUESTA.md"
+    },
+    {
+      "clave": "31337:0x0000000000000000000000000000000000000000000000000000000000000005:0",
+      "codigo": "ESCALAMIENTO",
+      "severidad": "CRITICA",
+      "bloque": 105,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "responsable": "Equipo de respuesta",
+      "procedimiento": "docs/RESPUESTA.md"
+    },
+    {
+      "clave": "31337:0x0000000000000000000000000000000000000000000000000000000000000006:0",
+      "codigo": "TRANSFERENCIA_ALTA",
+      "severidad": "ALTA",
+      "bloque": 106,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "responsable": "Equipo de respuesta",
+      "procedimiento": "docs/RESPUESTA.md"
+    }
+  ],
+  "incidentes": [
+    {
+      "codigo": "INCIDENTE_CORRELACIONADO",
+      "severidad": "CRITICA",
+      "evidencias": [
+        "31337:0x0000000000000000000000000000000000000000000000000000000000000004:0",
+        "31337:0x0000000000000000000000000000000000000000000000000000000000000005:0"
+      ],
+      "accion": "Preservar evidencia y solicitar pausa autorizada",
+      "responsable": "Equipo de respuesta",
+      "procedimiento": "docs/RESPUESTA.md"
+    }
+  ]
+}

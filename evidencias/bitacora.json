@@ -1,0 +1,96 @@
+[
+  {
+    "indice": 0,
+    "anterior": "0000000000000000000000000000000000000000000000000000000000000000",
+    "evento": {
+      "tipo": "RolConcedido",
+      "actor": "0x0000000000000000000000000000000000000069",
+      "rol": "OPERADOR",
+      "bloque": 100,
+      "chainId": 31337,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+      "logIndex": 0,
+      "removed": false
+    },
+    "hash": "4e628c7426226ea12f4faff474ae657869e0b09eff4926d7682d3ae5e85e1925"
+  },
+  {
+    "indice": 1,
+    "anterior": "4e628c7426226ea12f4faff474ae657869e0b09eff4926d7682d3ae5e85e1925",
+    "evento": {
+      "tipo": "Pausa",
+      "actor": "0x000000000000000000000000000000000000006a",
+      "bloque": 101,
+      "chainId": 31337,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+      "logIndex": 0,
+      "removed": false
+    },
+    "hash": "3dbc20c6a827ee9ac3bc5165e42406edd42948dba171f369f058c924a321f036"
+  },
+  {
+    "indice": 2,
+    "anterior": "3dbc20c6a827ee9ac3bc5165e42406edd42948dba171f369f058c924a321f036",
+    "evento": {
+      "tipo": "Transferencia",
+      "actor": "0x0000000000000000000000000000000000000068",
+      "cantidad": "250",
+      "bloque": 102,
+      "chainId": 31337,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000003",
+      "logIndex": 0,
+      "removed": false
+    },
+    "hash": "2e86ef27b9cd1588bdc9afb354fc4db4b7659825b173565c9b160bd2a22a0901"
+  },
+  {
+    "indice": 3,
+    "anterior": "2e86ef27b9cd1588bdc9afb354fc4db4b7659825b173565c9b160bd2a22a0901",
+    "evento": {
+      "tipo": "Actualizacion",
+      "actor": "0x000000000000000000000000000000000000006c",
+      "bloque": 103,
+      "chainId": 31337,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000004",
+      "logIndex": 0,
+      "removed": false
+    },
+    "hash": "fef76766f152b9a44596a5673ee2b2bbbc0ff1d516af3e0600c53ea1fa82b4c5"
+  },
+  {
+    "indice": 4,
+    "anterior": "fef76766f152b9a44596a5673ee2b2bbbc0ff1d516af3e0600c53ea1fa82b4c5",
+    "evento": {
+      "tipo": "RolConcedido",
+      "actor": "0x000000000000000000000000000000000000006c",
+      "rol": "ADMIN",
+      "bloque": 105,
+      "chainId": 31337,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000005",
+      "logIndex": 0,
+      "removed": false
+    },
+    "hash": "352accc3f9b1964ed8d9dc90496f10a4e254710cc58f5d0f4abeff51697a96b5"
+  },
+  {
+    "indice": 5,
+    "anterior": "352accc3f9b1964ed8d9dc90496f10a4e254710cc58f5d0f4abeff51697a96b5",
+    "evento": {
+      "tipo": "Transferencia",
+      "actor": "0x0000000000000000000000000000000000000068",
+      "cantidad": "1500",
+      "bloque": 106,
+      "chainId": 31337,
+      "contrato": "0x0000000000000000000000000000000000000066",
+      "txHash": "0x0000000000000000000000000000000000000000000000000000000000000006",
+      "logIndex": 0,
+      "removed": false
+    },
+    "hash": "50fe220602847b938aadae992392d052aa42eec2e81148acd91b9ed3902f55ab"
+  }
+]

@@ -1,0 +1,301 @@
+{
+  "caso": "CacaoAndes",
+  "vulnerable": {
+    "antes": {
+      "direccion": "0x8F4C09646E7FAaF8397F5c759Ac8C7E8d110fd5b",
+      "balance": "3200000000000000000",
+      "obligaciones": "3200000000000000000",
+      "saldoVictima": "3200000000000000000",
+      "saldoCliente": "0"
+    },
+    "despues": {
+      "direccion": "0x8F4C09646E7FAaF8397F5c759Ac8C7E8d110fd5b",
+      "balance": "0",
+      "obligaciones": "0",
+      "saldoVictima": "3200000000000000000",
+      "saldoCliente": "0"
+    },
+    "recibidoReceptor": "4000000000000000000"
+  },
+  "corregida": {
+    "despuesCallback": {
+      "direccion": "0x947D68861173F1e8B72B4F7E2b40e4aDb6b4DCF7",
+      "balance": "3200000000000000000",
+      "obligaciones": "3200000000000000000",
+      "saldoVictima": "3200000000000000000",
+      "saldoCliente": "0"
+    },
+    "recibidoReceptor": "800000000000000000",
+    "bloqueos": "1",
+    "pausaConfirmada": true,
+    "final": {
+      "direccion": "0x947D68861173F1e8B72B4F7E2b40e4aDb6b4DCF7",
+      "balance": "0",
+      "obligaciones": "0",
+      "saldoVictima": "0",
+      "saldoCliente": "0"
+    },
+    "invariante": {
+      "activos": "0",
+      "total": "0",
+      "suma": "0"
+    }
+  },
+  "oraculo": {
+    "valido": {
+      "permitido": true,
+      "codigo": "OK",
+      "precioReferencia": "25000000000"
+    },
+    "manipulado": {
+      "permitido": false,
+      "codigo": "DESVIACION"
+    }
+  },
+  "valoracionIlustrativa": {
+    "garantia": "100",
+    "factorBps": 5000,
+    "creditoConReferencia": "12500",
+    "creditoConSpotAlterado": "22500"
+  },
+  "solicitud": {
+    "permitido": true,
+    "codigo": "OK",
+    "resumen": {
+      "red": 31337,
+      "cuenta": "0x0000000000000000000000000000000000000065",
+      "destino": "0x0000000000000000000000000000000000000066",
+      "accion": "depositar",
+      "valorWei": "100000000000000000",
+      "cantidad": "100000000000000000",
+      "spender": null
+    }
+  },
+  "monitor": {
+    "procesados": 6,
+    "alertas": [
+      {
+        "clave": "31337:0x0000000000000000000000000000000000000000000000000000000000000002:0",
+        "codigo": "PAUSA",
+        "severidad": "MEDIA",
+        "bloque": 101,
+        "contrato": "0x0000000000000000000000000000000000000066",
+        "responsable": "Equipo de respuesta",
+        "procedimiento": "docs/RESPUESTA.md"
+      },
+      {
+        "clave": "31337:0x0000000000000000000000000000000000000000000000000000000000000004:0",
+        "codigo": "ACTUALIZACION_NO_APROBADA",
+        "severidad": "CRITICA",
+        "bloque": 103,
+        "contrato": "0x0000000000000000000000000000000000000066",
+        "responsable": "Equipo de respuesta",
+        "procedimiento": "docs/RESPUESTA.md"
+      },
+      {
+        "clave": "31337:0x0000000000000000000000000000000000000000000000000000000000000005:0",
+        "codigo": "ESCALAMIENTO",
+        "severidad": "CRITICA",
+        "bloque": 105,
+        "contrato": "0x0000000000000000000000000000000000000066",
+        "responsable": "Equipo de respuesta",
+        "procedimiento": "docs/RESPUESTA.md"
+      },
+      {
+        "clave": "31337:0x0000000000000000000000000000000000000000000000000000000000000006:0",
+        "codigo": "TRANSFERENCIA_ALTA",
+        "severidad": "ALTA",
+        "bloque": 106,
+        "contrato": "0x0000000000000000000000000000000000000066",
+        "responsable": "Equipo de respuesta",
+        "procedimiento": "docs/RESPUESTA.md"
+      }
+    ],
+    "incidentes": [
+      {
+        "codigo": "INCIDENTE_CORRELACIONADO",
+        "severidad": "CRITICA",
+        "evidencias": [
+          "31337:0x0000000000000000000000000000000000000000000000000000000000000004:0",
+          "31337:0x0000000000000000000000000000000000000000000000000000000000000005:0"
+        ],
+        "accion": "Preservar evidencia y solicitar pausa autorizada",
+        "responsable": "Equipo de respuesta",
+        "procedimiento": "docs/RESPUESTA.md"
+      }
+    ]
+  },
+  "bitacora": {
+    "registros": [
+      {
+        "indice": 0,
+        "anterior": "0000000000000000000000000000000000000000000000000000000000000000",
+        "evento": {
+          "tipo": "RolConcedido",
+          "actor": "0x0000000000000000000000000000000000000069",
+          "rol": "OPERADOR",
+          "bloque": 100,
+          "chainId": 31337,
+          "contrato": "0x0000000000000000000000000000000000000066",
+          "txHash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "logIndex": 0,
+          "removed": false
+        },
+        "hash": "4e628c7426226ea12f4faff474ae657869e0b09eff4926d7682d3ae5e85e1925"
+      },
+      {
+        "indice": 1,
+        "anterior": "4e628c7426226ea12f4faff474ae657869e0b09eff4926d7682d3ae5e85e1925",
+        "evento": {
+          "tipo": "Pausa",
+          "actor": "0x000000000000000000000000000000000000006a",
+          "bloque": 101,
+          "chainId": 31337,
+          "contrato": "0x0000000000000000000000000000000000000066",
+          "txHash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+          "logIndex": 0,
+          "removed": false
+        },
+        "hash": "3dbc20c6a827ee9ac3bc5165e42406edd42948dba171f369f058c924a321f036"
+      },
+      {
+        "indice": 2,
+        "anterior": "3dbc20c6a827ee9ac3bc5165e42406edd42948dba171f369f058c924a321f036",
+        "evento": {
+          "tipo": "Transferencia",
+          "actor": "0x0000000000000000000000000000000000000068",
+          "cantidad": "250",
+          "bloque": 102,
+          "chainId": 31337,
+          "contrato": "0x0000000000000000000000000000000000000066",
+          "txHash": "0x0000000000000000000000000000000000000000000000000000000000000003",
+          "logIndex": 0,
+          "removed": false
+        },
+        "hash": "2e86ef27b9cd1588bdc9afb354fc4db4b7659825b173565c9b160bd2a22a0901"
+      },
+      {
+        "indice": 3,
+        "anterior": "2e86ef27b9cd1588bdc9afb354fc4db4b7659825b173565c9b160bd2a22a0901",
+        "evento": {
+          "tipo": "Actualizacion",
+          "actor": "0x000000000000000000000000000000000000006c",
+          "bloque": 103,
+          "chainId": 31337,
+          "contrato": "0x0000000000000000000000000000000000000066",
+          "txHash": "0x0000000000000000000000000000000000000000000000000000000000000004",
+          "logIndex": 0,
+          "removed": false
+        },
+        "hash": "fef76766f152b9a44596a5673ee2b2bbbc0ff1d516af3e0600c53ea1fa82b4c5"
+      },
+      {
+        "indice": 4,
+        "anterior": "fef76766f152b9a44596a5673ee2b2bbbc0ff1d516af3e0600c53ea1fa82b4c5",
+        "evento": {
+          "tipo": "RolConcedido",
+          "actor": "0x000000000000000000000000000000000000006c",
+          "rol": "ADMIN",
+          "bloque": 105,
+          "chainId": 31337,
+          "contrato": "0x0000000000000000000000000000000000000066",
+          "txHash": "0x0000000000000000000000000000000000000000000000000000000000000005",
+          "logIndex": 0,
+          "removed": false
+        },
+        "hash": "352accc3f9b1964ed8d9dc90496f10a4e254710cc58f5d0f4abeff51697a96b5"
+      },
+      {
+        "indice": 5,
+        "anterior": "352accc3f9b1964ed8d9dc90496f10a4e254710cc58f5d0f4abeff51697a96b5",
+        "evento": {
+          "tipo": "Transferencia",
+          "actor": "0x0000000000000000000000000000000000000068",
+          "cantidad": "1500",
+          "bloque": 106,
+          "chainId": 31337,
+          "contrato": "0x0000000000000000000000000000000000000066",
+          "txHash": "0x0000000000000000000000000000000000000000000000000000000000000006",
+          "logIndex": 0,
+          "removed": false
+        },
+        "hash": "50fe220602847b938aadae992392d052aa42eec2e81148acd91b9ed3902f55ab"
+      }
+    ],
+    "checkpoint": {
+      "cantidad": 6,
+      "ultimoHash": "50fe220602847b938aadae992392d052aa42eec2e81148acd91b9ed3902f55ab"
+    }
+  },
+  "verificacionBitacora": {
+    "valida": true,
+    "codigo": "OK"
+  },
+  "recibos": [
+    {
+      "etapa": "Depósito víctima vulnerable",
+      "hash": "0x15664919c4dc100a4bdbad12d64a3f9dec977e9a03f1556849439e30864d72c0",
+      "bloque": 3,
+      "status": 1,
+      "gasUsado": "67785",
+      "eventos": 0
+    },
+    {
+      "etapa": "Reentrada vulnerable",
+      "hash": "0xe0c430ebc7a6a4f6c1c9fd5afb653b98232ff61428d04b1f9d3cf110466ad2a9",
+      "bloque": 5,
+      "status": 1,
+      "gasUsado": "200516",
+      "eventos": 0
+    },
+    {
+      "etapa": "Depósito víctima corregida",
+      "hash": "0xfe0ac0d7b2d7259cd4a6b94801434fb6c315adc30b13ca0b5e1db7e151694d9a",
+      "bloque": 6,
+      "status": 1,
+      "gasUsado": "69307",
+      "eventos": 1
+    },
+    {
+      "etapa": "Callback bloqueado y retiro propio permitido",
+      "hash": "0x808bcf8a689853f90b606c48cf0c1f2531a9ff9ea5aec9d284b2cda5dfc6e0b9",
+      "bloque": 8,
+      "status": 1,
+      "gasUsado": "167142",
+      "eventos": 2
+    },
+    {
+      "etapa": "Pausa no autorizada rechazada",
+      "hash": "0x1df034d34b1dad96245471f118eaa388f8000447476c9ffa74eac7a638d1c1b5",
+      "bloque": 9,
+      "status": 0,
+      "gasUsado": "23721",
+      "eventos": 0
+    },
+    {
+      "etapa": "Contención por seguridad",
+      "hash": "0x20513c91f300143e640ab706530279970779b0abc799570eef3e9dbfc8e63686",
+      "bloque": 10,
+      "status": 1,
+      "gasUsado": "47021",
+      "eventos": 1
+    },
+    {
+      "etapa": "Recuperación autorizada",
+      "hash": "0x68dcb8f50f8379b7639b7d897ee0f269c476cac64f6395303fdeff6ef9b72474",
+      "bloque": 11,
+      "status": 1,
+      "gasUsado": "25144",
+      "eventos": 1
+    },
+    {
+      "etapa": "Retiro legítimo de la víctima",
+      "hash": "0x66bd3c416cd1305e930f7baeece9c22e70a31f2a6932334dd25206e99342d8af",
+      "bloque": 12,
+      "status": 1,
+      "gasUsado": "37762",
+      "eventos": 1
+    }
+  ],
+  "alcance": "Contratos ejecutados en EVM en memoria; oráculos, solicitudes y eventos del monitor son entradas preparadas independientes de los recibos."
+}

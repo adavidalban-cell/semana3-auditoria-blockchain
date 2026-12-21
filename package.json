@@ -1,0 +1,21 @@
+{
+  "name": "semana3-auditoria-blockchain",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "hardhat": "3.0.9",
+    "ethers": "6.15.0",
+    "solc": "0.8.30",
+    "@openzeppelin/contracts": "5.4.0"
+  },
+  "scripts": {
+    "diagnostico": "node scripts/diagnostico.mjs",
+    "compilar": "node scripts/compilar.mjs",
+    "laboratorio": "node scripts/ejecutar.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

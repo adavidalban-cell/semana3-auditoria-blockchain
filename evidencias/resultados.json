@@ -1,0 +1,368 @@
+{
+  "caso": "CacaoAndes",
+  "total": 53,
+  "correctas": 53,
+  "pendientes": 0,
+  "errores": 0,
+  "resultados": [
+    {
+      "caso": "A01 reentrada reproduce la pérdida local en la versión vulnerable",
+      "grupo": "auditoria",
+      "estado": "OK",
+      "evidencia": {
+        "balanceBoveda": "0",
+        "recibido": "4000000000000000000",
+        "saldoVictimaSinRespaldo": "3200000000000000000"
+      }
+    },
+    {
+      "caso": "A02 una cuenta externa pausa la versión vulnerable",
+      "grupo": "auditoria",
+      "estado": "OK"
+    },
+    {
+      "caso": "A03 la versión vulnerable acepta un depósito cero",
+      "grupo": "auditoria",
+      "estado": "OK"
+    },
+    {
+      "caso": "A04 depósito corregido registra saldo obligación y evento",
+      "grupo": "auditoria",
+      "estado": "OK",
+      "evidencia": {
+        "activos": "3200000000000000000",
+        "total": "3200000000000000000",
+        "suma": "3200000000000000000"
+      }
+    },
+    {
+      "caso": "A05 depósito cero corregido revierte sin alterar obligaciones",
+      "grupo": "auditoria",
+      "estado": "OK"
+    },
+    {
+      "caso": "A06 retiro legítimo consume saldo y conserva respaldo",
+      "grupo": "auditoria",
+      "estado": "OK",
+      "evidencia": {
+        "activos": "0",
+        "total": "0",
+        "suma": "0"
+      }
+    },
+    {
+      "caso": "A07 un segundo retiro se rechaza",
+      "grupo": "auditoria",
+      "estado": "OK"
+    },
+    {
+      "caso": "A08 callback tolerante recupera solo su propio aporte",
+      "grupo": "auditoria",
+      "estado": "OK",
+      "evidencia": {
+        "activos": "3200000000000000000",
+        "total": "3200000000000000000",
+        "suma": "3200000000000000000"
+      }
+    },
+    {
+      "caso": "A09 callback que propaga el fallo revierte toda la transacción",
+      "grupo": "auditoria",
+      "estado": "OK"
+    },
+    {
+      "caso": "A10 receptor que rechaza ETH conserva su derecho al retiro",
+      "grupo": "auditoria",
+      "estado": "OK",
+      "evidencia": {
+        "activos": "800000000000000000",
+        "total": "800000000000000000",
+        "suma": "800000000000000000"
+      }
+    },
+    {
+      "caso": "A11 cuenta externa no puede pausar la bóveda corregida",
+      "grupo": "auditoria",
+      "estado": "OK"
+    },
+    {
+      "caso": "A12 cuenta externa no puede reanudar",
+      "grupo": "auditoria",
+      "estado": "OK"
+    },
+    {
+      "caso": "A13 pausa legítima bloquea depósitos y retiros",
+      "grupo": "auditoria",
+      "estado": "OK",
+      "evidencia": {
+        "activos": "3200000000000000000",
+        "total": "3200000000000000000",
+        "suma": "3200000000000000000"
+      }
+    },
+    {
+      "caso": "A14 reanudación legítima permite recuperar el depósito",
+      "grupo": "auditoria",
+      "estado": "OK"
+    },
+    {
+      "caso": "A15 rol de pausa no puede concederse administración",
+      "grupo": "auditoria",
+      "estado": "OK"
+    },
+    {
+      "caso": "A16 secuencia de doce depósitos y retiros mantiene la invariante",
+      "grupo": "auditoria",
+      "estado": "OK",
+      "evidencia": {
+        "activos": "110000000000000000",
+        "total": "110000000000000000",
+        "suma": "110000000000000000"
+      }
+    },
+    {
+      "caso": "O01 precios vigentes e independientes se aceptan",
+      "grupo": "oraculos",
+      "estado": "OK"
+    },
+    {
+      "caso": "O02 datos con más de sesenta segundos se rechazan",
+      "grupo": "oraculos",
+      "estado": "OK"
+    },
+    {
+      "caso": "O03 marcas futuras o cero se rechazan",
+      "grupo": "oraculos",
+      "estado": "OK"
+    },
+    {
+      "caso": "O04 precios cero y negativos no son válidos",
+      "grupo": "oraculos",
+      "estado": "OK"
+    },
+    {
+      "caso": "O05 activo y escala decimal deben coincidir",
+      "grupo": "oraculos",
+      "estado": "OK"
+    },
+    {
+      "caso": "O06 fuente desconocida y fuente repetida se rechazan",
+      "grupo": "oraculos",
+      "estado": "OK"
+    },
+    {
+      "caso": "O07 dos nombres del mismo proveedor no satisfacen independencia",
+      "grupo": "oraculos",
+      "estado": "OK"
+    },
+    {
+      "caso": "O08 spot manipulado y fuentes en desacuerdo se bloquean",
+      "grupo": "oraculos",
+      "estado": "OK"
+    },
+    {
+      "caso": "O09 fronteras de antigüedad y desviación son inclusivas",
+      "grupo": "oraculos",
+      "estado": "OK"
+    },
+    {
+      "caso": "O10 la regla conserva la decisión con liquidez temporal extrema",
+      "grupo": "oraculos",
+      "estado": "OK",
+      "evidencia": {
+        "capitalEsAmplificador": true,
+        "creditoIngenuo": "22500",
+        "creditoConReferencia": "12500"
+      }
+    },
+    {
+      "caso": "D01 solicitud legítima se decodifica y resume",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D02 aprobación acotada para el spender previsto se acepta",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D03 origen visualmente parecido se rechaza",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D04 otra red se rechaza",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D05 otra cuenta se rechaza",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D06 otro destino se rechaza",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D07 campos de secretos anidados se rechazan",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D08 solicitud vencida se rechaza incluso en el instante límite",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D09 aprobación ilimitada se rechaza aunque la etiqueta diga limitada",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D10 cantidades superiores a Number seguro conservan precisión",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D11 nonce ya utilizado se rechaza",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D12 intención visible distinta del calldata se rechaza",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D13 calldata desconocido o con bytes sobrantes se rechaza",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "D14 cambios de cuenta o red invalidan el contexto anterior",
+      "grupo": "dapp",
+      "estado": "OK"
+    },
+    {
+      "caso": "M01 seis eventos producen cuatro alertas y un incidente",
+      "grupo": "monitor",
+      "estado": "OK",
+      "evidencia": {
+        "procesados": 6,
+        "alertas": [
+          {
+            "clave": "31337:0x0000000000000000000000000000000000000000000000000000000000000002:0",
+            "codigo": "PAUSA",
+            "severidad": "MEDIA",
+            "bloque": 101,
+            "contrato": "0x0000000000000000000000000000000000000066",
+            "responsable": "Equipo de respuesta",
+            "procedimiento": "docs/RESPUESTA.md"
+          },
+          {
+            "clave": "31337:0x0000000000000000000000000000000000000000000000000000000000000004:0",
+            "codigo": "ACTUALIZACION_NO_APROBADA",
+            "severidad": "CRITICA",
+            "bloque": 103,
+            "contrato": "0x0000000000000000000000000000000000000066",
+            "responsable": "Equipo de respuesta",
+            "procedimiento": "docs/RESPUESTA.md"
+          },
+          {
+            "clave": "31337:0x0000000000000000000000000000000000000000000000000000000000000005:0",
+            "codigo": "ESCALAMIENTO",
+            "severidad": "CRITICA",
+            "bloque": 105,
+            "contrato": "0x0000000000000000000000000000000000000066",
+            "responsable": "Equipo de respuesta",
+            "procedimiento": "docs/RESPUESTA.md"
+          },
+          {
+            "clave": "31337:0x0000000000000000000000000000000000000000000000000000000000000006:0",
+            "codigo": "TRANSFERENCIA_ALTA",
+            "severidad": "ALTA",
+            "bloque": 106,
+            "contrato": "0x0000000000000000000000000000000000000066",
+            "responsable": "Equipo de respuesta",
+            "procedimiento": "docs/RESPUESTA.md"
+          }
+        ],
+        "incidentes": [
+          {
+            "codigo": "INCIDENTE_CORRELACIONADO",
+            "severidad": "CRITICA",
+            "evidencias": [
+              "31337:0x0000000000000000000000000000000000000000000000000000000000000004:0",
+              "31337:0x0000000000000000000000000000000000000000000000000000000000000005:0"
+            ],
+            "accion": "Preservar evidencia y solicitar pausa autorizada",
+            "responsable": "Equipo de respuesta",
+            "procedimiento": "docs/RESPUESTA.md"
+          }
+        ]
+      }
+    },
+    {
+      "caso": "M02 el mismo log recibido dos veces no duplica alertas",
+      "grupo": "monitor",
+      "estado": "OK"
+    },
+    {
+      "caso": "M03 una señal sin confirmaciones no activa el incidente",
+      "grupo": "monitor",
+      "estado": "OK"
+    },
+    {
+      "caso": "M04 un log marcado como removido se ignora",
+      "grupo": "monitor",
+      "estado": "OK"
+    },
+    {
+      "caso": "M05 otra red o contrato no se correlacionan",
+      "grupo": "monitor",
+      "estado": "OK"
+    },
+    {
+      "caso": "M06 cambio aprobado dentro de su ventana no genera alerta",
+      "grupo": "monitor",
+      "estado": "OK"
+    },
+    {
+      "caso": "M07 actor conocido sin una ventana válida genera alerta",
+      "grupo": "monitor",
+      "estado": "OK"
+    },
+    {
+      "caso": "M08 señales separadas por más de tres bloques no se correlacionan",
+      "grupo": "monitor",
+      "estado": "OK"
+    },
+    {
+      "caso": "B01 bitácora original coincide con su checkpoint",
+      "grupo": "bitacora",
+      "estado": "OK"
+    },
+    {
+      "caso": "B02 modificación de un evento se detecta",
+      "grupo": "bitacora",
+      "estado": "OK"
+    },
+    {
+      "caso": "B03 reordenar registros se detecta",
+      "grupo": "bitacora",
+      "estado": "OK"
+    },
+    {
+      "caso": "B04 truncar el final se detecta con el checkpoint independiente",
+      "grupo": "bitacora",
+      "estado": "OK"
+    },
+    {
+      "caso": "B05 rehacer hashes no sustituye el checkpoint confiable",
+      "grupo": "bitacora",
+      "estado": "OK"
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+TAP version 13
+# Subtest: A01 reentrada reproduce la pérdida local en la versión vulnerable
+ok 1 - A01 reentrada reproduce la pérdida local en la versión vulnerable
+  ---
+  duration_ms: 276.1418
+  type: 'test'
+  ...
+# Subtest: A02 una cuenta externa pausa la versión vulnerable
+ok 2 - A02 una cuenta externa pausa la versión vulnerable
+  ---
+  duration_ms: 90.9858
+  type: 'test'
+  ...
+# Subtest: A03 la versión vulnerable acepta un depósito cero
+ok 3 - A03 la versión vulnerable acepta un depósito cero
+  ---
+  duration_ms: 77.9176
+  type: 'test'
+  ...
+# Subtest: A04 depósito corregido registra saldo obligación y evento
+ok 4 - A04 depósito corregido registra saldo obligación y evento
+  ---
+  duration_ms: 125.7678
+  type: 'test'
+  ...
+# Subtest: A05 depósito cero corregido revierte sin alterar obligaciones
+ok 5 - A05 depósito cero corregido revierte sin alterar obligaciones
+  ---
+  duration_ms: 92.2905
+  type: 'test'
+  ...
+# Subtest: A06 retiro legítimo consume saldo y conserva respaldo
+ok 6 - A06 retiro legítimo consume saldo y conserva respaldo
+  ---
+  duration_ms: 172.7206
+  type: 'test'
+  ...
+# Subtest: A07 un segundo retiro se rechaza
+ok 7 - A07 un segundo retiro se rechaza
+  ---
+  duration_ms: 232.8297
+  type: 'test'
+  ...
+# Subtest: A08 callback tolerante recupera solo su propio aporte
+ok 8 - A08 callback tolerante recupera solo su propio aporte
+  ---
+  duration_ms: 329.9261
+  type: 'test'
+  ...
+# Subtest: A09 callback que propaga el fallo revierte toda la transacción
+ok 9 - A09 callback que propaga el fallo revierte toda la transacción
+  ---
+  duration_ms: 357.9835
+  type: 'test'
+  ...
+# Subtest: A10 receptor que rechaza ETH conserva su derecho al retiro
+ok 10 - A10 receptor que rechaza ETH conserva su derecho al retiro
+  ---
+  duration_ms: 250.051
+  type: 'test'
+  ...
+# Subtest: A11 cuenta externa no puede pausar la bóveda corregida
+ok 11 - A11 cuenta externa no puede pausar la bóveda corregida
+  ---
+  duration_ms: 76.8514
+  type: 'test'
+  ...
+# Subtest: A12 cuenta externa no puede reanudar
+ok 12 - A12 cuenta externa no puede reanudar
+  ---
+  duration_ms: 171.6412
+  type: 'test'
+  ...
+# Subtest: A13 pausa legítima bloquea depósitos y retiros
+ok 13 - A13 pausa legítima bloquea depósitos y retiros
+  ---
+  duration_ms: 297.9858
+  type: 'test'
+  ...
+# Subtest: A14 reanudación legítima permite recuperar el depósito
+ok 14 - A14 reanudación legítima permite recuperar el depósito
+  ---
+  duration_ms: 264.7139
+  type: 'test'
+  ...
+# Subtest: A15 rol de pausa no puede concederse administración
+ok 15 - A15 rol de pausa no puede concederse administración
+  ---
+  duration_ms: 93.5198
+  type: 'test'
+  ...
+# Subtest: A16 secuencia de doce depósitos y retiros mantiene la invariante
+ok 16 - A16 secuencia de doce depósitos y retiros mantiene la invariante
+  ---
+  duration_ms: 1642.305
+  type: 'test'
+  ...
+# Subtest: O01 precios vigentes e independientes se aceptan
+ok 17 - O01 precios vigentes e independientes se aceptan
+  ---
+  duration_ms: 4.2102
+  type: 'test'
+  ...
+# Subtest: O02 datos con más de sesenta segundos se rechazan
+ok 18 - O02 datos con más de sesenta segundos se rechazan
+  ---
+  duration_ms: 3.5645
+  type: 'test'
+  ...
+# Subtest: O03 marcas futuras o cero se rechazan
+ok 19 - O03 marcas futuras o cero se rechazan
+  ---
+  duration_ms: 3.1219
+  type: 'test'
+  ...
+# Subtest: O04 precios cero y negativos no son válidos
+ok 20 - O04 precios cero y negativos no son válidos
+  ---
+  duration_ms: 3.3306
+  type: 'test'
+  ...
+# Subtest: O05 activo y escala decimal deben coincidir
+ok 21 - O05 activo y escala decimal deben coincidir
+  ---
+  duration_ms: 2.7708
+  type: 'test'
+  ...
+# Subtest: O06 fuente desconocida y fuente repetida se rechazan
+ok 22 - O06 fuente desconocida y fuente repetida se rechazan
+  ---
+  duration_ms: 2.939
+  type: 'test'
+  ...
+# Subtest: O07 dos nombres del mismo proveedor no satisfacen independencia
+ok 23 - O07 dos nombres del mismo proveedor no satisfacen independencia
+  ---
+  duration_ms: 3.0842
+  type: 'test'
+  ...
+# Subtest: O08 spot manipulado y fuentes en desacuerdo se bloquean
+ok 24 - O08 spot manipulado y fuentes en desacuerdo se bloquean
+  ---
+  duration_ms: 3.0017
+  type: 'test'
+  ...
+# Subtest: O09 fronteras de antigüedad y desviación son inclusivas
+ok 25 - O09 fronteras de antigüedad y desviación son inclusivas
+  ---
+  duration_ms: 3.0765
+  type: 'test'
+  ...
+# Subtest: O10 la regla conserva la decisión con liquidez temporal extrema
+ok 26 - O10 la regla conserva la decisión con liquidez temporal extrema
+  ---
+  duration_ms: 2.1265
+  type: 'test'
+  ...
+# Subtest: D01 solicitud legítima se decodifica y resume
+ok 27 - D01 solicitud legítima se decodifica y resume
+  ---
+  duration_ms: 3.3289
+  type: 'test'
+  ...
+# Subtest: D02 aprobación acotada para el spender previsto se acepta
+ok 28 - D02 aprobación acotada para el spender previsto se acepta
+  ---
+  duration_ms: 3.1035
+  type: 'test'
+  ...
+# Subtest: D03 origen visualmente parecido se rechaza
+ok 29 - D03 origen visualmente parecido se rechaza
+  ---
+  duration_ms: 2.1163
+  type: 'test'
+  ...
+# Subtest: D04 otra red se rechaza
+ok 30 - D04 otra red se rechaza
+  ---
+  duration_ms: 2.6596
+  type: 'test'
+  ...
+# Subtest: D05 otra cuenta se rechaza
+ok 31 - D05 otra cuenta se rechaza
+  ---
+  duration_ms: 1.899
+  type: 'test'
+  ...
+# Subtest: D06 otro destino se rechaza
+ok 32 - D06 otro destino se rechaza
+  ---
+  duration_ms: 2.0138
+  type: 'test'
+  ...
+# Subtest: D07 campos de secretos anidados se rechazan
+ok 33 - D07 campos de secretos anidados se rechazan
+  ---
+  duration_ms: 2.6601
+  type: 'test'
+  ...
+# Subtest: D08 solicitud vencida se rechaza incluso en el instante límite
+ok 34 - D08 solicitud vencida se rechaza incluso en el instante límite
+  ---
+  duration_ms: 2.6732
+  type: 'test'
+  ...
+# Subtest: D09 aprobación ilimitada se rechaza aunque la etiqueta diga limitada
+ok 35 - D09 aprobación ilimitada se rechaza aunque la etiqueta diga limitada
+  ---
+  duration_ms: 3.2023
+  type: 'test'
+  ...
+# Subtest: D10 cantidades superiores a Number seguro conservan precisión
+ok 36 - D10 cantidades superiores a Number seguro conservan precisión
+  ---
+  duration_ms: 3.1204
+  type: 'test'
+  ...
+# Subtest: D11 nonce ya utilizado se rechaza
+ok 37 - D11 nonce ya utilizado se rechaza
+  ---
+  duration_ms: 2.1421
+  type: 'test'
+  ...
+# Subtest: D12 intención visible distinta del calldata se rechaza
+ok 38 - D12 intención visible distinta del calldata se rechaza
+  ---
+  duration_ms: 2.6495
+  type: 'test'
+  ...
+# Subtest: D13 calldata desconocido o con bytes sobrantes se rechaza
+ok 39 - D13 calldata desconocido o con bytes sobrantes se rechaza
+  ---
+  duration_ms: 2.7379
+  type: 'test'
+  ...
+# Subtest: D14 cambios de cuenta o red invalidan el contexto anterior
+ok 40 - D14 cambios de cuenta o red invalidan el contexto anterior
+  ---
+  duration_ms: 2.8685
+  type: 'test'
+  ...
+# Subtest: M01 seis eventos producen cuatro alertas y un incidente
+ok 41 - M01 seis eventos producen cuatro alertas y un incidente
+  ---
+  duration_ms: 3.0343
+  type: 'test'
+  ...
+# Subtest: M02 el mismo log recibido dos veces no duplica alertas
+ok 42 - M02 el mismo log recibido dos veces no duplica alertas
+  ---
+  duration_ms: 1.9665
+  type: 'test'
+  ...
+# Subtest: M03 una señal sin confirmaciones no activa el incidente
+ok 43 - M03 una señal sin confirmaciones no activa el incidente
+  ---
+  duration_ms: 1.9304
+  type: 'test'
+  ...
+# Subtest: M04 un log marcado como removido se ignora
+ok 44 - M04 un log marcado como removido se ignora
+  ---
+  duration_ms: 3.203
+  type: 'test'
+  ...
+# Subtest: M05 otra red o contrato no se correlacionan
+ok 45 - M05 otra red o contrato no se correlacionan
+  ---
+  duration_ms: 1.779
+  type: 'test'
+  ...
+# Subtest: M06 cambio aprobado dentro de su ventana no genera alerta
+ok 46 - M06 cambio aprobado dentro de su ventana no genera alerta
+  ---
+  duration_ms: 1.8751
+  type: 'test'
+  ...
+# Subtest: M07 actor conocido sin una ventana válida genera alerta
+ok 47 - M07 actor conocido sin una ventana válida genera alerta
+  ---
+  duration_ms: 1.8847
+  type: 'test'
+  ...
+# Subtest: M08 señales separadas por más de tres bloques no se correlacionan
+ok 48 - M08 señales separadas por más de tres bloques no se correlacionan
+  ---
+  duration_ms: 1.7776
+  type: 'test'
+  ...
+# Subtest: B01 bitácora original coincide con su checkpoint
+ok 49 - B01 bitácora original coincide con su checkpoint
+  ---
+  duration_ms: 2.223
+  type: 'test'
+  ...
+# Subtest: B02 modificación de un evento se detecta
+ok 50 - B02 modificación de un evento se detecta
+  ---
+  duration_ms: 2.1343
+  type: 'test'
+  ...
+# Subtest: B03 reordenar registros se detecta
+ok 51 - B03 reordenar registros se detecta
+  ---
+  duration_ms: 2.0514
+  type: 'test'
+  ...
+# Subtest: B04 truncar el final se detecta con el checkpoint independiente
+ok 52 - B04 truncar el final se detecta con el checkpoint independiente
+  ---
+  duration_ms: 2.7398
+  type: 'test'
+  ...
+# Subtest: B05 rehacer hashes no sustituye el checkpoint confiable
+ok 53 - B05 rehacer hashes no sustituye el checkpoint confiable
+  ---
+  duration_ms: 2.0079
+  type: 'test'
+  ...
+# Subtest: E01 compilador fijado 0.8.30
+ok 54 - E01 compilador fijado 0.8.30
+  ---
+  duration_ms: 1.6318
+  type: 'test'
+  ...
+# Subtest: E02 contratos generan ABI y bytecode
+ok 55 - E02 contratos generan ABI y bytecode
+  ---
+  duration_ms: 0.2993
+  type: 'test'
+  ...
+# Subtest: E03 EVM local usa chainId 31337
+ok 56 - E03 EVM local usa chainId 31337
+  ---
+  duration_ms: 9.3719
+  type: 'test'
+  ...
+# Subtest: E04 constructor rechaza dirección cero
+ok 57 - E04 constructor rechaza dirección cero
+  ---
+  duration_ms: 12.7459
+  type: 'test'
+  ...
+# Subtest: E05 constructor exige separación inicial de roles
+ok 58 - E05 constructor exige separación inicial de roles
+  ---
+  duration_ms: 13.1154
+  type: 'test'
+  ...
+# Subtest: E06 bytecode está presente en la dirección desplegada
+ok 59 - E06 bytecode está presente en la dirección desplegada
+  ---
+  duration_ms: 1.9746
+  type: 'test'
+  ...
+# Subtest: E07 ABI permite codificar y decodificar el depósito
+ok 60 - E07 ABI permite codificar y decodificar el depósito
+  ---
+  duration_ms: 2.2917
+  type: 'test'
+  ...
+# Subtest: E08 serialización estable y bitácora vacía definida
+ok 61 - E08 serialización estable y bitácora vacía definida
+  ---
+  duration_ms: 1.6587
+  type: 'test'
+  ...
+1..61
+# tests 61
+# suites 0
+# pass 61
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11654.5823
